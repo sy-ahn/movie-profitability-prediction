@@ -95,4 +95,4 @@ Profit = Revenue - Budget
 ## 10. Project Files
 
 - [Data Collection & Analysis Notebook](./movie_data_analysis.ipynb)
-- [Final Presentation](./presentation.pdf)
+- [Final Presentation](./movie-profitability-prediction-presentation.pdf)
