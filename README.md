@@ -19,11 +19,13 @@
 
 ## 3. Dataset
 
-- **Data Source:** Kaggle Movie Dataset, TMDB API
-- **Data Scope:** 2010년 이후 개봉한 영어권 영화
+- **Data Source**
+  - [The Ultimate Film Statistics Dataset for ML (Kaggle)](https://www.kaggle.com/datasets/alessandrolobello/the-ultimate-film-statistics-dataset-for-ml)
+  - [TMDB API](https://developer.themoviedb.org/)
+- **Data Scope:** 2010년 이후 개봉한 영어 영화
 - **Dataset Size:** 1,486개 영화, 17개 컬럼
 
-기존 데이터셋의 영화 목록을 기반으로 TMDB API를 활용하여 추가 데이터를 수집했습니다. 실제 투자 상황을 고려해 개봉 이후의 평점과 투표 수 등은 입력 피처에서 제외했습니다.
+Kaggle 데이터셋의 영화 목록을 기반으로 TMDB API를 활용하여 추가 데이터를 수집했습니다. 개봉 전 수익성 예측이라는 프로젝트 목적에 맞춰 개봉 이후의 평점과 투표 수 등은 입력 피처에서 제외하고, 감독 및 배우의 과거 작품 정보, 제작사 규모, 시장 경쟁도 등의 신규 피처를 설계했습니다.
 
 ## 4. Feature Engineering
 
